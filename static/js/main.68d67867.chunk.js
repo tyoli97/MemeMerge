@@ -599,7 +599,7 @@
                                                                                 ],
                                                                             }),
                                                                         }),
-                                                                        Object(Y.jsx)("span", { children: "Twitter" }),
+                                                                        Object(Y.jsx)("span", { children: "X" }),
                                                                     ],
                                                                 }),
                                                             }),
