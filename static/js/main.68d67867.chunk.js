@@ -380,10 +380,10 @@
                                                     Object(Y.jsxs)("div", {
                                                         className: "minting_box",
                                                         children: [
-                                                            Object(Y.jsx)("p", { className: "Nanum-font", children: ".003 Ξ, 2 FREE per wallet" }),
+                                                            Object(Y.jsx)("p", { className: "Nanum-font", children: "0.00024 Ξ (4.02 USDC), 1 FREE per wallet" }),
                                                             Object(Y.jsxs)("h1", {
                                                                 className: "Nanum-font",
-                                                                children: ["MINTED OUT", Object(Y.jsx)("br", {}), Object(Y.jsx)("span", { children: "3696 SUPPLY | 6 per TX" })],
+                                                                children: ["MINT IS LIVE", Object(Y.jsx)("br", {}), Object(Y.jsx)("span", { children: "4020 SUPPLY | 4 per TX" })],
                                                             }),
                                                             null != t.account
                                                                 ? Object(Y.jsx)(Y.Fragment, {
@@ -405,7 +405,7 @@
                                                                                                     },
                                                                                                     children: Object(Y.jsx)("img", { src: K, alt: "plus" }),
                                                                                                 }),
-                                                                                                Object(Y.jsxs)("span", { children: [o, " COINBASE PUNK"] }),
+                                                                                                Object(Y.jsxs)("span", { children: [o, " x402 PUNK"] }),
                                                                                                 Object(Y.jsx)("button", {
                                                                                                     type: "button",
                                                                                                     onClick: function increamentNum() {
@@ -549,7 +549,7 @@
                                         children: Object(Y.jsxs)("div", {
                                             className: "container",
                                             children: [
-                                                Object(Y.jsx)("a", { className: "navbar-brand", href: "/", children: "COINBASE PUNKS" }),
+                                                Object(Y.jsx)("a", { className: "navbar-brand", href: "/", children: "x402 PUNKS" }),
                                                 Object(Y.jsx)("button", { className: "navbar-toggler", id: "moblieToggle", children: Object(Y.jsx)("i", { className: "fas fa-bars" }) }),
                                                 Object(Y.jsx)("div", {
                                                     className: "collapse navbar-collapse",
@@ -561,7 +561,7 @@
                                                                 className: "nav-item",
                                                                 children: Object(Y.jsxs)("a", {
                                                                     className: "nav-link box_menu_3 socialLinks",
-                                                                    href: "https://twitter.com/CoinbasePunks_",
+                                                                    href: "https://twitter.com/x402Punks_",
                                                                     target: "_blank",
                                                                     children: [
                                                                         Object(Y.jsx)("svg", {
