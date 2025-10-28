@@ -283,7 +283,7 @@
                                                     }
                                                     return r(!0), (e = t.web3.utils.toWei((x * o).toString())), (i.next = 6), t.Testing123.methods.balanceOf(t.account).call();
                                                 case 6:
-                                                    return (n = i.sent), (i.next = 9), t.Testing123.methods.MAX_FREE_PER_WALLET().call();
+                                                    return (n = i.sent), (i.next = 9), t.Testing123.methods.MAX_FREE__WALLET().call();
                                                 case 9:
                                                     (a = i.sent),
                                                         Number(n) < Number(a) && Number(o.toString()) <= Number(a) && (e = t.web3.utils.toWei((0).toString())),
@@ -380,7 +380,7 @@
                                                     Object(Y.jsxs)("div", {
                                                         className: "minting_box",
                                                         children: [
-                                                            Object(Y.jsx)("p", { className: "Nanum-font", children: "0.00024 Ξ (4.02 USDC), 1 FREE per wallet" }),
+                                                            Object(Y.jsx)("p", { className: "Nanum-font", children: "0.000402 Ξ (1.65 USDC), 1 FREE per wallet" }),
                                                             Object(Y.jsxs)("h1", {
                                                                 className: "Nanum-font",
                                                                 children: ["MINT IS LIVE", Object(Y.jsx)("br", {}), Object(Y.jsx)("span", { children: "4020 SUPPLY | 4 per TX" })],
