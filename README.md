@@ -196,3 +196,17 @@ Aremihca/
 ---
 
 *Aremihca is an independent experiment in multi-model character design, not an official project of the AI companies referenced above.*
+
+---
+
+## Support MemeMerge
+
+If you enjoy MemeMerge and want to support its continued development, research, and experimentation, donations are greatly appreciated.
+
+**Support the project:**
+
+`8xKEMTap6YrQwdqGSNVVKx3aUutaEMWmyvbPL2HQ8FGN`
+
+All contributions help support the development of MemeMerge and future AI-generated character experiments.
+
+Thank you for supporting independent AI experimentation.
