@@ -2,7 +2,7 @@
 
 **Multi-model meme synthesis. Seven AI model families. Nine source memes. One new character: Aremihca.**
 
-![MemeMerge — composition overview showing nine source memes combined into Aremihca](Aremihca_display.png)
+![MemeMerge — composition overview showing nine source memes combined into Aremihca](images/Aremihca_display.png)
 
 **MemeMerge** is an independent multi-model AI workflow for generating new meme characters by combining concepts, visual traits, and design proposals from multiple AI model families.
 
