@@ -28,7 +28,7 @@ The workflow consists of:
 - **Concept generation:** Models propose recognizable traits, visual combinations, character identities, and naming suggestions.
 - **Image synthesis:** Available image-generation models produce visual interpretations of the proposed concepts.
 - **AI-directed selection:** A director evaluates the submitted proposals and determines the final character specification.
-- **Evidence preservation:** Generation records, provenance information, hashes, and verification scripts document the execution.
+- ** preservation:** Generation records, provenance information, hashes, and verification scripts document the execution.
 
 The result is a multi-model AI framework for experimenting with collaborative character design and meme synthesis.
 
@@ -140,7 +140,7 @@ MemeMerge uses a multi-provider architecture, allowing different AI model famili
 
 **Final image generation:** `openai/gpt-image-2.5-sunburst`
 
-The recorded design proposals, name suggestions, director decision, and final image request are available in [`evidence/trail/`](evidence/trail/).
+The recorded design proposals, name suggestions, director decision, and final image request are available in [`original_trail.MD`](original_trail.MD).
 
 ---
 
